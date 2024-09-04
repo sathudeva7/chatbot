@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build":  "babel src --extensions \".ts,.tsx\" --out-dir dist",
+    "dev": "node init && vite",
+    "build": "node init && babel src --extensions \".ts,.tsx\" --out-dir dist",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start": "node app.tsx"
+    "start": "node init && node app.tsx"
   },
   "dependencies": {
     "@editorjs/editorjs": "^2.30.5",
