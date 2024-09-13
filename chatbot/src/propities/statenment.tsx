@@ -55,7 +55,7 @@ const StatementForm = () => {
       <div className="mb-4 relative">
         <button
           onClick={handleActionsButtonClick}
-          className="w-full bg-blue-600 text-white rounded-md p-2 flex justify-between items-center"
+          className="w-full border border-gray-300  rounded-md p-2 flex justify-between items-center"
         >
           Actions ({selectedActions.length})
           <span className={`ml-2 transform ${actionsVisible ? 'rotate-180' : 'rotate-0'}`}>
@@ -221,6 +221,16 @@ const StatementForm = () => {
 };
 
 export default StatementForm;
+
+
+
+
+
+
+
+
+
+
 
 
 
